@@ -1,0 +1,20 @@
+# date: 2026-11-28T19:09:35+00:00
+# host: heat-node1   bin: build/heat   decomp: strips   case: 1
+# steps: 500  r: 0.24  reps: 3  hostfile: cluster/hosts_three_2slots
+# mpirun (Open MPI) 4.1.6
+# hostfile:
+#   100.112.127.82 slots=2
+#   100.74.132.105 slots=2
+#   100.107.239.37 slots=2
+### mpirun -np 6 --map-by node --hostfile cluster/hosts_three_2slots --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp strips  (rep 1)
+--------------------------------------------------------------------------
+WARNING: Open MPI failed to TCP connect to a peer MPI process.  This
+should not happen.
+
+Your Open MPI job may now hang or fail.
+
+  Local host: heat-node2
+  PID:        1116
+  Message:    connect() to 100.112.127.82:1025 failed
+  Error:      Operation now in progress (115)
+--------------------------------------------------------------------------
