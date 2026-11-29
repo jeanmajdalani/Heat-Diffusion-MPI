@@ -1,0 +1,10 @@
+# date: 2026-11-28T20:55:43+00:00
+# host: heat-node1   bin: build/heat   decomp: strips   case: 1
+# steps: 500  r: 0.24  reps: 1  hostfile: cluster/hosts_three_2slots
+# mpirun (Open MPI) 4.1.6
+# hostfile:
+#   100.112.127.82 slots=2
+#   100.74.132.105 slots=2
+#   100.107.239.37 slots=2
+### mpirun -np 6 --map-by node --hostfile cluster/hosts_three_2slots --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 2048 --steps 500 --r 0.24 --decomp strips  (rep 1)
+decomp=strips P=6 N=2048 steps=500 r=0.23999999999999999 dt=5.7220458984374998e-08 T=2.86102294921875e-05 t_total=300.85198947800001 t_comp=1.2581315510000017 t_comm=300.13224008200001
