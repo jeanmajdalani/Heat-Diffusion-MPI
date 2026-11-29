@@ -1,0 +1,13 @@
+pair,decomp,P,smallest_N_where_model_says_P_ranks_beat_1_rank
+node1-node2,strips,2,32768
+node1-node2,strips,4,19483
+node1-node2,blocks,2,32768
+node1-node2,blocks,4,13777
+node1-jean,strips,2,77935
+node1-jean,strips,4,55108
+node1-jean,blocks,2,77935
+node1-jean,blocks,4,32768
+node2-jean,strips,2,46340
+node2-jean,strips,4,32768
+node2-jean,blocks,2,46340
+node2-jean,blocks,4,27554
