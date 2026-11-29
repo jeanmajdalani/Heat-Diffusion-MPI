@@ -1,0 +1,3 @@
+heat-jean slots=2
+heat-node1 slots=2
+heat-node2 slots=2
