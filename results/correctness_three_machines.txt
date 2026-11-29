@@ -1,0 +1,19 @@
+# Correctness on three machines: Jean + node1 + node2 (cluster/hosts_three_names)
+Sun Nov 29 11:38:59 EET 2026
+commit: 2cb259d
+100.107.239.37  heat-jean        jean.majdalani@  linux    -                                             
+100.112.127.82  heat-node1       alohassoun02@    linux    active; relay "par", tx 61125992 rx 60873184  
+100.74.132.105  heat-node2       alohassoun02@    linux    active; relay "par", tx 89313068 rx 87215428  
+100.103.232.40  heat-node3       alohassoun02@    linux    offline, last seen 3d ago                     
+heat-jean slots=2
+heat-node1 slots=2
+heat-node2 slots=2
+decomp=serial P=1 N=64 steps=20 r=0.20000000000000001 dt=4.8828125000000003e-05 T=0.0009765625 t_total=4.9310000000000001e-05 t_comp=4.9310000000000001e-05 t_comm=0
+decomp=strips P=3 N=64 steps=20 r=0.20000000000000001 dt=4.8828125000000003e-05 T=0.0009765625 t_total=3.9330119560000001 t_comp=6.3331999999416411e-05 t_comm=3.6692293419999995
+IDENTIQUE strips P=3
+decomp=strips P=6 N=64 steps=20 r=0.20000000000000001 dt=4.8828125000000003e-05 T=0.0009765625 t_total=4.1888693129999997 t_comp=0.00019231399999952714 t_comm=4.0154993789999995
+IDENTIQUE strips P=6
+decomp=blocks P=3 N=64 steps=20 r=0.20000000000000001 dt=4.8828125000000003e-05 T=0.0009765625 t_total=3.881247874 t_comp=9.0450000000463771e-05 t_comm=3.7481949680000013
+IDENTIQUE blocks P=3
+decomp=blocks P=6 N=64 steps=20 r=0.20000000000000001 dt=4.8828125000000003e-05 T=0.0009765625 t_total=9.1051435260000009 t_comp=3.8659000001217692e-05 t_comm=9.0888354670000009
+IDENTIQUE blocks P=6
