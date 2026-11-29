@@ -1,0 +1,15 @@
+# date: 2026-11-29T14:31:12+00:00
+# host: heat-node1   bin: build/heat   decomp: strips   case: 1
+# steps: 500  r: 0.24  reps: 3  hostfile: cluster/hosts
+# mpirun (Open MPI) 4.1.6
+# hostfile:
+#   100.112.127.82 slots=2
+#   100.74.132.105 slots=2
+#   100.107.239.37 slots=16
+### mpirun -np 2 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp strips  (rep 1)
+decomp=strips P=2 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=53.911911502999999 t_comp=0.2795596979999177 t_comm=53.734775552000023
+### mpirun -np 2 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp strips  (rep 2)
+[heat-node1:03070] plm:rsh: Warning: setpgid(3077,3077) failed in parent with errno=Permission denied(13)
+decomp=strips P=2 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=54.598033030000003 t_comp=0.2674138790000184 t_comm=54.372367428999965
+### mpirun -np 2 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp strips  (rep 3)
+decomp=strips P=2 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=55.502101158000002 t_comp=0.29394481400001393 t_comm=55.257010777000055

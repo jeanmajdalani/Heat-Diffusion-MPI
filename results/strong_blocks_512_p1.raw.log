@@ -1,0 +1,14 @@
+# date: 2026-11-29T10:20:15+00:00
+# host: heat-node1   bin: build/heat   decomp: blocks   case: 1
+# steps: 500  r: 0.24  reps: 3  hostfile: cluster/hosts
+# mpirun (Open MPI) 4.1.6
+# hostfile:
+#   100.112.127.82 slots=2
+#   100.74.132.105 slots=2
+#   100.107.239.37 slots=16
+### mpirun -np 1 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp blocks  (rep 1)
+decomp=blocks P=1 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=0.109326427 t_comp=0.10922884499999998 t_comm=6.2238999999930542e-05
+### mpirun -np 1 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp blocks  (rep 2)
+decomp=blocks P=1 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=0.10138222400000001 t_comp=0.10109889299999998 t_comm=0.00024993699999999272
+### mpirun -np 1 --map-by node --hostfile cluster/hosts --mca btl_tcp_if_include tailscale0 --mca oob_tcp_if_include tailscale0 build/heat --case 1 --N 512 --steps 500 --r 0.24 --decomp blocks  (rep 3)
+decomp=blocks P=1 N=512 steps=500 r=0.23999999999999999 dt=9.1552734374999997e-07 T=0.000457763671875 t_total=0.101420646 t_comp=0.10132730399999998 t_comm=6.1192000000081742e-05
